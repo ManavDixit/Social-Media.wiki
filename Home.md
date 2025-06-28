@@ -37,4 +37,3 @@ This project is a fully functional social media platform developed using the **M
 
 ---
 
-Start exploring the wiki from the [[Architecture](https://chatgpt.com/c/Architecture.md)](./Architecture.md) page!
