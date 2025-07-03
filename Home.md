@@ -31,7 +31,7 @@ This project is a fully functional social media platform developed using the **M
 ## 📦 Deployment Plan
 
 * Frontend: Netlify or Vercel
-* Backend: VPS
+* Backend: Netlify 
 * Database: MongoDB Atlas
 * Media Storage: Locally on Server now ,Plan to use Cloudinary or AWS S3 ib future 
 
