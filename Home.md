@@ -10,11 +10,11 @@ This project is a fully functional social media platform developed using the **M
 
 ## 📚 Wiki Pages
 
-* [[Architecture](https://chatgpt.com/c/Architecture.md)](./Architecture.md)
-* [[Features](https://chatgpt.com/c/Features.md)](./Features.md)
-* [[Roadmap](https://chatgpt.com/c/Roadmap.md)](./Roadmap.md)
-* [[Ideas & Future Plans](https://chatgpt.com/c/Ideas-and-Future-Plans.md)](./Ideas-and-Future-Plans.md)
-* [[FAQ](https://chatgpt.com/c/FAQ.md)](./FAQ.md)
+* [Architecture](https://github.com/ManavDixit/Social-Media/wiki/Architecture)
+* [Features](https://github.com/ManavDixit/Social-Media/wiki/Features)
+* [Roadmap](https://github.com/ManavDixit/Social-Media/wiki/Roadmap)
+* [Ideas & Future Plans](https://github.com/ManavDixit/Social-Media/wiki/Ideas-&-Future-Plans)
+* [FAQ](https://github.com/ManavDixit/Social-Media/wiki/FAQ)
 
 ---
 
