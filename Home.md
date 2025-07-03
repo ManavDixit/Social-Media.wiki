@@ -13,7 +13,7 @@ This project is a fully functional social media platform developed using the **M
 * [Architecture](https://github.com/ManavDixit/Social-Media/wiki/Architecture)
 * [Features](https://github.com/ManavDixit/Social-Media/wiki/Features)
 * [Roadmap](https://github.com/ManavDixit/Social-Media/wiki/Roadmap)
-* [Ideas & Future Plans](https://github.com/ManavDixit/Social-Media/wiki/Ideas And Future Plans ‐ Social Media Wiki)
+* [Ideas & Future Plans](https://github.com/ManavDixit/Social-Media/wiki/Ideas-And-Future-Plans-%E2%80%90-Social-Media-Wiki)
 * [FAQ](https://github.com/ManavDixit/Social-Media/wiki/Faq-‐-Social-Media-Wiki)
 
 ---
